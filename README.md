@@ -20,13 +20,13 @@ This portfolio is meant to be a blend of minimalism and information. It has the 
 ## Hosting Locally
 
 1. Clone the repository
-⁠ git clone https://github.com/TopMyster/portfolio
+⁠ ```git clone https://github.com/TopMyster/portfolio```
 2. Install dependencies
- npm install⁠
+ ```npm install⁠```
 3. Start the development server
- npm run dev⁠
+ ```npm run dev⁠```
 4. Open in your browser
- Go to ⁠http://localhost:3000⁠
+ ```Go to ⁠http://localhost:3000⁠```
 
 
 © 2026 TopMyster
