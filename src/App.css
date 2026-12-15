@@ -1,6 +1,6 @@
 :root {
   color-scheme: light dark;
-  --bg-color: light-dark(#FAFAFA, #161616);
+  --bg-color: light-dark(#FAFAFA, #0C0A09);
   --txt-color: light-dark(#161616, #FAFAFA);
   --social-image-filter: invert(0);
 
